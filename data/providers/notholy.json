@@ -4,24 +4,26 @@
   "aliases": [
     "not-holy"
   ],
-  "category": "IaaS",
+  "category": "Specialized",
   "website": "https://notholy.com",
   "api_base_url": "https://api.notholy.com/v1",
   "popular_models": [
-    "notholy-wisp",
+    "notholy-vector",
+    "notholy-vector-1214",
     "notholy-specter",
     "notholy-pulse",
-    "notholy-vector",
-    "notholy-wraith"
+    "notholy-wraith",
+    "notholy-shade"
   ],
   "env_variable": "NOTHOLY_API_KEY",
   "openai_compatible": true,
   "notes": "Abliterated models for offensive security work (pentest, bug bounty, reverse engineering, malware analysis). OpenAI-compatible Chat Completions at /v1 and Anthropic Messages at /v1/messages, same key. All models list 1M context, tool calling and reasoning. Public model list without a key: https://api.notholy.com/v1/models. Prepaid credits. Docs: https://docs.notholy.com",
   "models": [
+    "notholy-vector",
+    "notholy-vector-1214",
     "notholy-specter",
     "notholy-pulse",
-    "notholy-vector",
-    "notholy-wisp",
-    "notholy-wraith"
+    "notholy-wraith",
+    "notholy-shade"
   ]
 }
